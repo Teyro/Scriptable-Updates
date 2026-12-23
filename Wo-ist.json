@@ -1,12 +1,14 @@
 {
   "name": "Wo-ist",
-  "version": "1.3.2",
-  "datum": "2026-10-22",
+  "version": "1.4.0",
+  "datum": "2026-12-23",
   "neu": [
-    "Karten schneller und akkusparender: unverändertes Kartenbild wird wiederverwendet, Kacheln werden gleichzeitig geladen"
+    "Neue Glas-Optik in Widgets und Vollbild-Ansicht",
+    "Verlauf vollständig: Bewegungen unterwegs fehlten bei Personen",
+    "Einträge ohne Standort, Akku von iCloud3/Tractive und Widget-Größen korrigiert"
   ],
-  "pruef": "4a5b415d37c26bbc2c47e71f8a796c8e81cbf23ecdc4d0b7104bdd6cc9bcbd13",
+  "pruef": "c0737459a7807a590a32c5257f111175c9cd708a99dfc081272a1c247f3d6c26",
   "datei": "Wo-ist.js.enc",
   "verschluesselt": true,
-  "nonce": "56e6d503361d0b9e647e6f53"
+  "nonce": "deb172c9648bc693806e5faf"
 }
