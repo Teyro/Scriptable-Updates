@@ -1,12 +1,13 @@
 {
   "name": "Wo-ist",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "datum": "2026-12-23",
   "neu": [
-    "Mittleres und großes Widget zeigen jetzt fünf statt vier Einträge, im großen stehen Personen zuerst"
+    "Neue Personen aus Home Assistant werden beim Öffnen des Skripts angeboten",
+    "Mittleres und großes Widget zeigen fünf statt vier Einträge"
   ],
-  "pruef": "c5b17ef9a3e51f687eb40a063398f3c57bc860f846a493e498d0ec270196c40a",
+  "pruef": "28117e342c7807d6975b2a8891f1a2b29a10bc167b5d18a33011a1c3788d96d1",
   "datei": "Wo-ist.js.enc",
   "verschluesselt": true,
-  "nonce": "e32bd9b01d78f69cea960b43"
+  "nonce": "c4a974cfed273af88125879c"
 }
