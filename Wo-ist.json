@@ -1,14 +1,12 @@
 {
   "name": "Wo-ist",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "datum": "2026-12-23",
   "neu": [
-    "Neue Glas-Optik in Widgets und Vollbild-Ansicht",
-    "Verlauf vollständig: Bewegungen unterwegs fehlten bei Personen",
-    "Einträge ohne Standort, Akku von iCloud3/Tractive und Widget-Größen korrigiert"
+    "Mittleres und großes Widget zeigen jetzt fünf statt vier Einträge, im großen stehen Personen zuerst"
   ],
-  "pruef": "c0737459a7807a590a32c5257f111175c9cd708a99dfc081272a1c247f3d6c26",
+  "pruef": "c5b17ef9a3e51f687eb40a063398f3c57bc860f846a493e498d0ec270196c40a",
   "datei": "Wo-ist.js.enc",
   "verschluesselt": true,
-  "nonce": "deb172c9648bc693806e5faf"
+  "nonce": "e32bd9b01d78f69cea960b43"
 }
