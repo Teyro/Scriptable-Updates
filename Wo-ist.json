@@ -1,13 +1,13 @@
 {
   "name": "Wo-ist",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "datum": "2026-12-23",
   "neu": [
-    "Neue Personen aus Home Assistant werden beim Öffnen des Skripts angeboten",
-    "Mittleres und großes Widget zeigen fünf statt vier Einträge"
+    "Kleines Widget neu: Karte bis zum Rand, Zone groß, Ort und Entfernung darunter, kein Kasten mehr",
+    "Kleines Widget nimmt helle oder dunkle Karte statt Satellit (Luftbild weiter mit „satellit“ im Parameter)"
   ],
-  "pruef": "28117e342c7807d6975b2a8891f1a2b29a10bc167b5d18a33011a1c3788d96d1",
+  "pruef": "ddc0a248dfca20710ececc5faaa5cf6c596249143f1f908fb66ee97ea16f9720",
   "datei": "Wo-ist.js.enc",
   "verschluesselt": true,
-  "nonce": "c4a974cfed273af88125879c"
+  "nonce": "f28631fd23c65c8a3d18a551"
 }
